@@ -68,7 +68,7 @@ header {
 .product-list .searchbar {
   background: var(--input-bg);
   color: var(--text);
-  border: 1px solid var(--line);
+  border: 1px solid white;
 }
 .product-list .searchbar::placeholder {
   color: var(--muted-text);
@@ -375,12 +375,16 @@ body::before {
   outline-offset: 3px;
 }
 
-:root[data-theme="arctic-mint"] .list-wrapper .product:not(.on-list):not(.item-open),
+:root[data-theme="arctic-mint"]
+  .list-wrapper
+  .product:not(.on-list):not(.item-open),
 :root[data-theme="arctic-mint"] .weekly-day-card,
 :root[data-theme="arctic-mint"] .weekly-day-card h4,
 :root[data-theme="arctic-mint"] .recipe-selected-item,
 :root[data-theme="arctic-mint"] .recipe-selected-title,
-:root[data-theme="black-white"] .list-wrapper .product:not(.on-list):not(.item-open),
+:root[data-theme="black-white"]
+  .list-wrapper
+  .product:not(.on-list):not(.item-open),
 :root[data-theme="black-white"] .weekly-day-card,
 :root[data-theme="black-white"] .weekly-day-card h4,
 :root[data-theme="black-white"] .recipe-selected-item,
